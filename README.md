@@ -54,9 +54,10 @@
 | 🧠 **Synthetic Brain MRI Lab** | DCGAN research, Python, JS | [🔗 Live App](https://synthetic-brain-mri-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Generatin-brain-mri-image) |
 | 📞 **Contact Centre Capacity Planner** | Power BI, workforce analytics, JS | [🔗 Live App](https://contact-centre-capacity-planner.vercel.app/) | [💻 Code](https://github.com/shrikar09/call-centre-dashboard-using-power-bi) |
 | 📈 **PowerCo Retention Intelligence — BCG X Simulation** | Python research, CSV analytics, HTML/JS | [🔗 Live App](https://powerco-retention-intelligence.vercel.app/) | [💻 Code](https://github.com/shrikar09/BCGx-) |
+| 💬 **FinSight Financial Chatbot — BCG X Simulation** | Python research, rule-based queries, CSV analytics, HTML/JS | [🔗 Live App](https://finsight-financial-chatbot.vercel.app/) | [💻 Code](https://github.com/shrikar09/Gen-AI) |
 | 🎓 **UniTAD Student Platform** | Next.js, React, FastAPI, PostgreSQL | [🌐 Website](https://tadorg.com) | [📄 Technical Overview](https://github.com/shrikar09/Uni-Tad) |
 
-*The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. They are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code.*
+*The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. FinSight supports local CSV upload and uses clearly labelled fictional sample data until an annual report is supplied. These demos are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code.*
 
 ---
 
@@ -67,7 +68,6 @@
 | 🏥 **Medical Procurement ERP** | Flask, SQLite, Docker, role-based workflows | [💻 Code](https://github.com/shrikar09/medical-procurement-erp-) |
 | 🐳 **Student Registration App** | React, Spring Boot, MariaDB, Docker, AWS architecture | [💻 Code](https://github.com/shrikar09/student-app) |
 | 💧 **Water Quality Classification** | Keras, scikit-learn, classification experiments | [💻 Notebook](https://github.com/shrikar09/water-quality-) |
-| 🤖 **BCG X Financial Chatbot Simulation** | Python, pandas, financial data lookup | [💻 Notebook](https://github.com/shrikar09/Gen-AI) |
 | ☁️ **Data Science & Cloud Portfolio** | Forecasting, analytics, reliability and error budgets | [💻 Explore](https://github.com/shrikar09/Data-science---cloud-portfolio-) |
 
 ---
