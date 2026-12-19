@@ -1,16 +1,102 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**shrikar09/shrikar09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Shrikar Wagh 👋
 
-Here are some ideas to get you started:
+**Data Scientist | Cloud & DevOps Engineer | Founder of UniTAD**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Leeds, UK / Pune, India · Turning data into actionable insights and scalable products
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shrikar09)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrikar.wagh@gmail.com)
+[![UniTAD](https://img.shields.io/badge/UniTAD-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tadorg.com)
+
+</div>
+
+---
+
+### 💼 Experience
+
+- **Founder — UniTAD:** Student-focused product development, technical architecture, integrations and data-led product strategy.
+- **DevOps Engineer — TAD Global:** Cloud engineering and application delivery.
+- **Data Science & Cloud Engineering:** Python analytics, AWS workflows, machine learning and dashboards.
+- **Business Intelligence & MI:** SQL, Power BI, operational reporting and automation.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 MSc Data Science — Leeds Beckett University; background in Electronics & Telecommunication Engineering.
+- ☁️ Passionate about AWS, cloud infrastructure, containerisation and scalable applications.
+- 📊 Interested in applied machine learning, predictive analytics, business intelligence and reproducible research.
+- 🚀 Building UniTAD, a digital companion for international students.
+- 🎯 Open to Data Science, Data Analytics, BI, Cloud and DevOps opportunities.
+
+---
+
+### 🛠️ Technical Toolkit
+
+| Domain | Skills & Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL |
+| **Analytics & BI** | Pandas, NumPy, Power BI, DAX, Power Query, Excel, Tableau, Looker Studio |
+| **Machine Learning & Deep Learning** | Scikit-learn, TensorFlow, Keras, XGBoost, classification, clustering, forecasting |
+| **Cloud & DevOps** | AWS, Lambda, Bedrock, Docker, Kubernetes, Git, GitHub |
+| **Applications & APIs** | Flask, FastAPI, React, Spring Boot, REST APIs, Stripe |
+| **Databases & Deployment** | PostgreSQL, SQL Server, MariaDB, SQLite, Vercel, Render |
+
+---
+
+### 🚀 Featured Live Projects
+
+| Project | Core Stack | Live Demo | Repository |
+| :--- | :--- | :---: | :---: |
+| ☕ **Starbucks Customer Loyalty & Offer Simulator** | Python, ML research, HTML/JS | [🔗 Live App](https://loyalty-offer-simulator.vercel.app/) | [💻 Code](https://github.com/shrikar09/Starbucks-customer-loyalty-) |
+| 🧠 **Synthetic Brain MRI Lab** | DCGAN research, Python, JS | [🔗 Live App](https://synthetic-brain-mri-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Generatin-brain-mri-image) |
+| 📞 **Contact Centre Capacity Planner** | Power BI, workforce analytics, JS | [🔗 Live App](https://contact-centre-capacity-planner.vercel.app/) | [💻 Code](https://github.com/shrikar09/call-centre-dashboard-using-power-bi) |
+| 🎓 **UniTAD Student Platform** | Next.js, React, FastAPI, PostgreSQL | [🌐 Website](https://tadorg.com) | [📄 Technical Overview](https://github.com/shrikar09/Uni-Tad) |
+
+*The first three demos are standalone interactive simulators accompanying the original research or dashboard, not deployed versions of the underlying models. UniTAD's repository is a public technical overview, not production source code.*
+
+---
+
+### 📂 Featured Research & Engineering Projects
+
+| Project | Focus | Repository |
+| :--- | :--- | :---: |
+| 📈 **PowerCo Customer Churn — BCG X Simulation** | Churn analysis, feature engineering, retention strategy | [💻 Code](https://github.com/shrikar09/BCGx-) |
+| 🏥 **Medical Procurement ERP** | Flask, SQLite, Docker, role-based workflows | [💻 Code](https://github.com/shrikar09/medical-procurement-erp-) |
+| 🐳 **Student Registration App** | React, Spring Boot, MariaDB, Docker, AWS architecture | [💻 Code](https://github.com/shrikar09/student-app) |
+| 💧 **Water Quality Classification** | Keras, scikit-learn, classification experiments | [💻 Notebook](https://github.com/shrikar09/water-quality-) |
+| 🤖 **BCG X Financial Chatbot Simulation** | Python, pandas, financial data lookup | [💻 Notebook](https://github.com/shrikar09/Gen-AI) |
+| ☁️ **Data Science & Cloud Portfolio** | Forecasting, analytics, reliability and error budgets | [💻 Explore](https://github.com/shrikar09/Data-science---cloud-portfolio-) |
+
+---
+
+### 🔁 Project Methodology
+
+```mermaid
+flowchart LR
+ A["Problem & requirements"] --> B["Data exploration & design"]
+ B --> C["Modelling or implementation"]
+ C --> D["Evaluation & testing"]
+ D --> E["Documentation & deployment"]
+```
+
+---
+
+### 📈 GitHub Stats
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=shrikar09&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrikar09&layout=compact&theme=tokyonight&hide_border=true" width="45%" alt="Top Languages" />
+</div>
+
+---
+
+### 📬 Connect With Me
+
+- **Email:** [shrikar.wagh@gmail.com](mailto:shrikar.wagh@gmail.com)
+- **GitHub:** [github.com/shrikar09](https://github.com/shrikar09)
+- **UniTAD:** [tadorg.com](https://tadorg.com)
+
+<p align="center"><i>⭐ Explore my repositories for research, architecture diagrams and interactive demos.</i></p>
