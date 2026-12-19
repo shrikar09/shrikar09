@@ -53,9 +53,10 @@
 | ☕ **Starbucks Customer Loyalty & Offer Simulator** | Python, ML research, HTML/JS | [🔗 Live App](https://loyalty-offer-simulator.vercel.app/) | [💻 Code](https://github.com/shrikar09/Starbucks-customer-loyalty-) |
 | 🧠 **Synthetic Brain MRI Lab** | DCGAN research, Python, JS | [🔗 Live App](https://synthetic-brain-mri-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Generatin-brain-mri-image) |
 | 📞 **Contact Centre Capacity Planner** | Power BI, workforce analytics, JS | [🔗 Live App](https://contact-centre-capacity-planner.vercel.app/) | [💻 Code](https://github.com/shrikar09/call-centre-dashboard-using-power-bi) |
+| 📈 **PowerCo Retention Intelligence — BCG X Simulation** | Python research, CSV analytics, HTML/JS | [🔗 Live App](https://powerco-retention-intelligence.vercel.app/) | [💻 Code](https://github.com/shrikar09/BCGx-) |
 | 🎓 **UniTAD Student Platform** | Next.js, React, FastAPI, PostgreSQL | [🌐 Website](https://tadorg.com) | [📄 Technical Overview](https://github.com/shrikar09/Uni-Tad) |
 
-*The first three demos are standalone interactive simulators accompanying the original research or dashboard, not deployed versions of the underlying models. UniTAD's repository is a public technical overview, not production source code.*
+*The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. They are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code.*
 
 ---
 
@@ -63,7 +64,6 @@
 
 | Project | Focus | Repository |
 | :--- | :--- | :---: |
-| 📈 **PowerCo Customer Churn — BCG X Simulation** | Churn analysis, feature engineering, retention strategy | [💻 Code](https://github.com/shrikar09/BCGx-) |
 | 🏥 **Medical Procurement ERP** | Flask, SQLite, Docker, role-based workflows | [💻 Code](https://github.com/shrikar09/medical-procurement-erp-) |
 | 🐳 **Student Registration App** | React, Spring Boot, MariaDB, Docker, AWS architecture | [💻 Code](https://github.com/shrikar09/student-app) |
 | 💧 **Water Quality Classification** | Keras, scikit-learn, classification experiments | [💻 Notebook](https://github.com/shrikar09/water-quality-) |
