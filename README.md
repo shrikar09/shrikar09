@@ -50,6 +50,7 @@
 
 | Project | Core Stack | Live Demo | Repository |
 | :--- | :--- | :---: | :---: |
+| ☁️ **CloudOps Academy** | Node.js, MongoDB, Docker Compose, GitHub Actions, Terraform / AWS reference | [🔗 Live Demo](https://cloudopsacademy.vercel.app/) | [💻 Code](https://github.com/shrikar09/cloudopsacademy) |
 | ☕ **Starbucks Customer Loyalty & Offer Simulator** | Python, ML research, HTML/JS | [🔗 Live App](https://loyalty-offer-simulator.vercel.app/) | [💻 Code](https://github.com/shrikar09/Starbucks-customer-loyalty-) |
 | 🧠 **Synthetic Brain MRI Lab** | DCGAN research, Python, JS | [🔗 Live App](https://synthetic-brain-mri-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Generatin-brain-mri-image) |
 | 📞 **Contact Centre Capacity Planner** | Power BI, workforce analytics, JS | [🔗 Live App](https://contact-centre-capacity-planner.vercel.app/) | [💻 Code](https://github.com/shrikar09/call-centre-dashboard-using-power-bi) |
@@ -57,7 +58,7 @@
 | 💬 **FinSight Financial Chatbot — BCG X Simulation** | Python research, rule-based queries, CSV analytics, HTML/JS | [🔗 Live App](https://finsight-financial-chatbot.vercel.app/) | [💻 Code](https://github.com/shrikar09/Gen-AI) |
 | 🎓 **UniTAD Student Platform** | Next.js, React, FastAPI, PostgreSQL | [🌐 Website](https://tadorg.com) | [📄 Technical Overview](https://github.com/shrikar09/Uni-Tad) |
 
-*The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. FinSight supports local CSV upload and uses clearly labelled fictional sample data until an annual report is supplied. These demos are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code.*
+*The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. FinSight supports local CSV upload and uses clearly labelled fictional sample data until an annual report is supplied. These demos are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code. CloudOps Academy's live Vercel portfolio demo uses browser-local profiles and progress; the tested local microservices and AWS infrastructure reference are documented in its repository.*
 
 ---
 
