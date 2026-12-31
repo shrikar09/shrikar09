@@ -50,6 +50,7 @@
 
 | Project | Core Stack | Live Demo | Repository |
 | :--- | :--- | :---: | :---: |
+| 🔢 **DigitLab – Trained Model Inference** | Python, scikit-learn, MLflow, JavaScript, GitHub Actions | [🔗 Live Demo](https://digit-inference-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Data-science---cloud-portfolio-/tree/main/digit-inference) |
 | ☁️ **CloudOps Academy** | Node.js, MongoDB, Docker Compose, GitHub Actions, Terraform / AWS reference | [🔗 Live Demo](https://cloudopsacademy.vercel.app/) | [💻 Code](https://github.com/shrikar09/cloudopsacademy) |
 | ☕ **Starbucks Customer Loyalty & Offer Simulator** | Python, ML research, HTML/JS | [🔗 Live App](https://loyalty-offer-simulator.vercel.app/) | [💻 Code](https://github.com/shrikar09/Starbucks-customer-loyalty-) |
 | 🧠 **Synthetic Brain MRI Lab** | DCGAN research, Python, JS | [🔗 Live App](https://synthetic-brain-mri-lab.vercel.app/) | [💻 Code](https://github.com/shrikar09/Generatin-brain-mri-image) |
@@ -61,6 +62,12 @@
 *The analytics demos are standalone scenario or evaluation workspaces accompanying the original research; PowerCo also supports local CSV analysis. FinSight supports local CSV upload and uses clearly labelled fictional sample data until an annual report is supplied. These demos are not deployed versions of underlying trained models. UniTAD's repository is a public technical overview, not production source code. CloudOps Academy's live Vercel portfolio demo uses browser-local profiles and progress; the tested local microservices and AWS infrastructure reference are documented in its repository.*
 
 ---
+
+### Engineering evidence
+
+- **DigitLab:** 97.78% held-out accuracy (450 test samples); real fitted model weights run in the browser. [MLflow / CI run](https://github.com/shrikar09/Data-science---cloud-portfolio-/actions/runs/52869100964) · [Model source and evaluation](https://github.com/shrikar09/Data-science---cloud-portfolio-/tree/main/digit-inference).
+- **CloudOps Academy:** [Animated walkthrough](https://github.com/shrikar09/cloudopsacademy/tree/main/docs/videos) · [Measured live reliability probe](https://github.com/shrikar09/cloudopsacademy/blob/main/docs/live-reliability.md) · [CI check](https://github.com/shrikar09/cloudopsacademy/actions/runs/52869527002). The public frontend is live; the AWS reference is not provisioned.
+- **UniTAD:** [Technical contribution evidence and verification guide](https://github.com/shrikar09/Uni-Tad/blob/main/contributions.md). Private PR links require existing authorisation; account attribution alone is not independent proof of personal authorship.
 
 ### 📂 Featured Research & Engineering Projects
 
